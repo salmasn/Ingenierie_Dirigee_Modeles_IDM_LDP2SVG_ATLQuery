@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8B5CF6"/>
+    </marker>
+  </defs>
+  <style>
+    .text { font-family: Arial; font-size: 14px; }
+  </style>
+
+  <!-- DÃ©but du processus -->
+  <circle cx="100" cy="200" r="25" fill="#10B981" stroke="#1F2937"/>
+  <text class="text" x="100" y="205" text-anchor="middle">Debut</text>
+
+  <!-- ActivitÃ©s -->
+  <!-- ActivitÃ©: 1 -->
+  <rect x="210.0" y="175.0" width="100" height="50" fill="#6366F1" stroke="#1F2937" rx="10"/>
+  <text class="text" x="260" y="205" text-anchor="middle">Activite 1</text>
+
+  <!-- ActivitÃ©: 2 -->
+  <rect x="370.0" y="175.0" width="100" height="50" fill="#6366F1" stroke="#1F2937" rx="10"/>
+  <text class="text" x="420" y="205" text-anchor="middle">Activite 2</text>
+
+  <!-- ActivitÃ©: 3 -->
+  <rect x="530.0" y="175.0" width="100" height="50" fill="#6366F1" stroke="#1F2937" rx="10"/>
+  <text class="text" x="580" y="205" text-anchor="middle">Activite 3</text>
+
+  <!-- Fin du processus -->
+  <circle cx="740" cy="200" r="25" fill="#EF4444" stroke="#1F2937"/>
+  <text class="text" x="740" y="205" text-anchor="middle">Fin</text>
+
+  <!-- FlÃ¨ches de transition -->
+  <!-- FlÃ¨che: DÃ©but -> PremiÃ¨re ActivitÃ© -->
+  <line x1="125" y1="200" x2="210.0" y2="200" stroke="#8B5CF6" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <line x1="310.0" y1="200" x2="370.0" y2="200" stroke="#8B5CF6" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="470.0" y1="200" x2="530.0" y2="200" stroke="#8B5CF6" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <!-- FlÃ¨che: DerniÃ¨re ActivitÃ© -> Fin -->
+  <line x1="630.0" y1="200" x2="715" y2="200" stroke="#8B5CF6" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+</svg>
